@@ -1,0 +1,6 @@
+// Bld.inf
+// Component description file for Kiina (CJK / pinyin render test)
+
+PRJ_MMPFILES
+
+Kiina.mmp

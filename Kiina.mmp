@@ -1,0 +1,40 @@
+// Kiina.mmp
+// Series 80 v1.0 (Crystal 6.0) HSK flashcard app
+
+TARGET        Kiina.app
+TARGETTYPE    app
+UID           0x100039CE 0x01000A11
+TARGETPATH    \system\apps\Kiina
+
+SOURCEPATH    .
+SOURCE        Kiina_Main.cpp
+SOURCE        Kiina_Application.cpp
+SOURCE        Kiina_Document.cpp
+SOURCE        Kiina_AppUi.cpp
+SOURCE        Kiina_AppView.cpp
+SOURCE        Kiina_Deck.cpp
+SOURCE        Kiina_Article.cpp
+SOURCE        Kiina_Dict.cpp
+SOURCE        Kiina_Util.cpp
+
+USERINCLUDE   .
+SYSTEMINCLUDE \epoc32\include
+
+RESOURCE      Kiina.rss
+
+START BITMAP  Kiina.mbm
+TARGETPATH    \system\apps\Kiina
+SOURCEPATH    .
+SOURCE        c12 background.bmp
+END
+
+LIBRARY       euser.lib
+LIBRARY       apparc.lib
+LIBRARY       cone.lib
+LIBRARY       eikcore.lib
+LIBRARY       eikcoctl.lib
+LIBRARY       ws32.lib
+LIBRARY       gdi.lib
+LIBRARY       fbscli.lib
+LIBRARY       bitgdi.lib
+LIBRARY       efsrv.lib

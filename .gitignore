@@ -1,0 +1,29 @@
+release/
+__pycache__/
+tmp/
+
+# build output
+*.app
+*.APP
+*.rsc
+*.RSC
+*.mbm
+*.MBM
+*.sis
+*.SIS
+
+# Nokia SDK fonts - not ours to redistribute
+*.gdr
+*.GDR
+
+# third-party or generated data: download / build it yourself
+cedict_ts.u8
+KIINA.DIC
+
+# personal study data and fetched news articles
+*.tsv
+*.TSV
+*.CFG
+seen.txt
+
+*.psp

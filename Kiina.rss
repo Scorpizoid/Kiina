@@ -1,0 +1,122 @@
+// Kiina.rss
+// Resource file for Kiina - Series 80 v1.0 (Crystal 6.0)
+
+NAME KIIN
+
+#include <eikon.rh>
+#include <eikcore.rsg>
+#include "Kiina.hrh"
+
+RESOURCE RSS_SIGNATURE { }
+
+RESOURCE TBUF { buf = "Kiina"; }
+
+RESOURCE EIK_APP_INFO
+    {
+    menubar = r_kiina_menubar;
+    cba     = r_kiina_cba_home;   // app opens on the home screen
+    }
+
+// Home screen: only Select and Exit
+RESOURCE CBA r_kiina_cba_home
+    {
+    breadth = 80;
+    buttons =
+        {
+        CBA_BUTTON { id = EKiinaCmdInfo; txt = "Valitse"; },
+        CBA_BUTTON { txt = ""; },
+        CBA_BUTTON { txt = ""; },
+        CBA_BUTTON { id = EEikCmdExit;   txt = "Poistu"; }
+        };
+    }
+
+// Reader - arrows move word by word; button 1 label ("Lisaa sana") gets its
+// umlauts in UpdateCba()
+RESOURCE CBA r_kiina_cba
+    {
+    breadth = 80;
+    buttons =
+        {
+        CBA_BUTTON { id = EKiinaCmdInfo;    txt = "Info"; },
+        CBA_BUTTON { id = EKiinaCmdAddWord; txt = "Lisaa\nsana"; },
+        CBA_BUTTON { txt = ""; },
+        CBA_BUTTON { id = EEikCmdExit;      txt = "Poistu"; }
+        };
+    }
+
+// "Muokattavat sanat" list
+RESOURCE CBA r_kiina_cba_fix
+    {
+    breadth = 80;
+    buttons =
+        {
+        CBA_BUTTON { id = EKiinaCmdFixDelete; txt = "Pyyhi"; },
+        CBA_BUTTON { txt = ""; },
+        CBA_BUTTON { txt = ""; },
+        CBA_BUTTON { id = EEikCmdExit;        txt = "Poistu"; }
+        };
+    }
+
+// "Aiemmat" - read-only history of every flashcard ever answered right
+RESOURCE CBA r_kiina_cba_history
+    {
+    breadth = 80;
+    buttons =
+        {
+        CBA_BUTTON { txt = ""; },
+        CBA_BUTTON { txt = ""; },
+        CBA_BUTTON { txt = ""; },
+        CBA_BUTTON { id = EEikCmdExit; txt = "Poistu"; }
+        };
+    }
+
+// Dictionary - live pinyin search
+RESOURCE CBA r_kiina_cba_dict
+    {
+    breadth = 80;
+    buttons =
+        {
+        CBA_BUTTON { id = EKiinaCmdClear; txt = "Tyhjenna"; },  // real label set in UpdateCba()
+        CBA_BUTTON { txt = ""; },
+        CBA_BUTTON { txt = ""; },
+        CBA_BUTTON { id = EEikCmdExit;    txt = "Poistu"; }
+        };
+    }
+
+// Flashcards - pinyin quiz: "Tarkista" grades the typed answer
+RESOURCE CBA r_kiina_cba_cards
+    {
+    breadth = 80;
+    buttons =
+        {
+        CBA_BUTTON { id = EKiinaCmdInfo; txt = "Tarkista"; },
+        CBA_BUTTON { id = EKiinaCmdNext; txt = "Seuraava"; },
+        CBA_BUTTON { id = EKiinaCmdPrev; txt = "Edellinen"; },
+        CBA_BUTTON { id = EEikCmdExit;   txt = "Poistu"; }
+        };
+    }
+
+RESOURCE MENU_BAR r_kiina_menubar
+    {
+    titles =
+        {
+        MENU_TITLE { menu_pane = r_kiina_menu; txt = "Kiina"; }
+        };
+    }
+
+RESOURCE MENU_PANE r_kiina_menu
+    {
+    items =
+        {
+        MENU_ITEM { command = EKiinaCmdHome;          txt = "Etusivu"; },
+        MENU_ITEM { command = EKiinaCmdModeCards;     txt = "Opettelukortit"; },
+        MENU_ITEM { command = EKiinaCmdModeReader;    txt = "Uutisartikkeli"; },
+        MENU_ITEM { command = EKiinaCmdModeDict;      txt = "Sanakirja"; },
+        MENU_ITEM { command = EKiinaCmdMarkFix;       txt = "Merkkaa muokattavaksi"; },
+        MENU_ITEM { command = EKiinaCmdShowFixList;   txt = "Muokattavat sanat"; },
+        MENU_ITEM { command = EKiinaCmdReloadDeck;    txt = "Lataa kortit"; },
+        MENU_ITEM { command = EKiinaCmdReloadArticle; txt = "Lataa artikkeli"; },
+        MENU_ITEM { command = EKiinaCmdAbout;         txt = "Tietoja"; },
+        MENU_ITEM { command = EEikCmdExit;            txt = "Poistu"; }
+        };
+    }

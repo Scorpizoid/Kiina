@@ -1,0 +1,28 @@
+// Kiina.hrh
+// Command IDs shared between .rss and C++
+
+#ifndef __KIINA_HRH__
+#define __KIINA_HRH__
+
+enum TKiinaCommandIds
+    {
+    EKiinaCmdInfo = 0x1000,   // Flip / reveal reading / select (home)
+    EKiinaCmdNext,
+    EKiinaCmdPrev,
+    EKiinaCmdHome,
+    EKiinaCmdModeCards,
+    EKiinaCmdModeReader,
+    EKiinaCmdModeDict,
+    EKiinaCmdClear,
+    EKiinaCmdAddWord,
+    EKiinaCmdMarkFix,
+    EKiinaCmdShowFixList,
+    EKiinaCmdFixDelete,
+    EKiinaCmdShuffle,
+    EKiinaCmdResetOrder,
+    EKiinaCmdReloadDeck,
+    EKiinaCmdReloadArticle,
+    EKiinaCmdAbout
+    };
+
+#endif // __KIINA_HRH__

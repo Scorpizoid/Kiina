@@ -16,7 +16,7 @@ Hanzi are drawn with the CJK bitmap font on the device (the "PublicDomainUnicode
 
 ## Install
 
-Install `Kiina.sis` from the [latest release](https://github.com/Scorpizoid/Kiina9210/releases), then make the data files below.
+Install `Kiina.sis` from the [latest release](https://github.com/Scorpizoid/Kiina/releases), then make the data files below.
 
 ## Data files
 

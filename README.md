@@ -14,6 +14,10 @@ A Mandarin Chinese study app (HSK 3 / 4) for the **Nokia 9210 Communicator** (Sy
 
 Hanzi are drawn with the CJK bitmap font on the device (the "PublicDomainUnicode" typeface). Pinyin is numbered (`ni3 hao3`) because that font has no tone marks.
 
+## Install
+
+Install `Kiina.sis` from the [latest release](https://github.com/Scorpizoid/Kiina9210/releases), then make the data files below.
+
 ## Data files
 
 The repository holds no dictionary or study data. Make them on a PC (Python 3.7+):
@@ -50,6 +54,7 @@ With the Nokia 9210 SDK (Series 80 v1.0), in this folder:
 | `dicteditor.pyw`, `dictfix.py` | Dictionary corrections (GUI and command line) |
 | `make_flashcards.py`, `csv2tsv.pl`, `news2reader.py` | Deck and article makers |
 | `hsk34.txt` | HSK 3.0 (2021) level 3 and 4 words |
+| `tools/make_release.py` | Packs the source and SIS zips |
 
 ## Credits and licences
 
